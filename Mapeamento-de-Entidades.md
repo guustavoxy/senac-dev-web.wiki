@@ -1,1 +1,1 @@
-[[text](url)](https://github.com/weltoncastoldi/senac-dev-web.wiki.git)
+git clone https://github.com/weltoncastoldi/senac-dev-web.wiki.git
